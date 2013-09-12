@@ -39,7 +39,7 @@
   <tr><td>Paper Status Notification</td><td>:</td><td>25 October, 2013
 </td></tr>
   <tr><td>Final Manuscript Due</td><td>:</td><td>27 October, 2013</td></tr>
-<tr><td>Publication Date</td><td>:</td><td>Determined by Editorial Board</td></tr></table>
+<tr><td>Publication Date</td><td>:</td><td>Determined by the Editor-in-Chief</td></tr></table>
 </body>
 </html>
 
