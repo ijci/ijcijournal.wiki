@@ -1,3 +1,13 @@
+<h4><a name="oct">October 2013, Volume 2, Number 5</a></h4>
+<table class="show" align="center" width="100%" >
+<tr><td><p><b>An Efficient Method for Recognizing the Low Quality Fingerprint Verification by Means of Cross Correlation</b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2513ijci01.pdf">Pdf</a>&nbsp;]<br>
+<span>V.Karthikeyan<sup>1</sup> and V.J.Vijayalakshmi<sup>2</sup>, <sup>1</sup>SVSCE, India and <sup>2</sup>SKCET, India</span></p></td></tr>
+
+<tr><td><p><b>Genetic Algorithm Guided Key Generation in Wireless Communication (GAKG)</b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2513ijci02.pdf">Pdf</a>&nbsp;]<br>
+<span>Arindam Sarkar and J. K. Mandal, University of Kalyani, India</span></p></td></tr></table>
+
+
+
 <h4><a name="aug">August 2013, Volume 2, Number 4</a></h4>
 
 <tr><td><p><b>Financial Time Series Analysis Based on Normalized Mutual Information Functions</b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2413ijci01.pdf">Pdf</a>&nbsp;]<br>
