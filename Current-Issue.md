@@ -5,7 +5,7 @@
 
 <tr><td><p><b>Semantic Web: Information Retrieval from World Wide Web  </b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2613ijci02.pdf">Pdf</a>&nbsp;]<br>
 <span>Javad Pashaei Barbin and Isa Maleki, Islamic Azad University, Iran</span></p></td></tr>
-
+</table>
 
 <h4><a name="oct">October 2013, Volume 2, Number 5</a></h4>
 <table class="show" align="center" width="100%" >
