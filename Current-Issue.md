@@ -1,3 +1,12 @@
+<h4><a name="dec">December 2013, Volume 2, Number 6</a></h4>
+<table class="show" align="center" width="100%" >
+<tr><td><p><b>Suitable Wind Turbine Selection using Evaluation of Wind Energy Potential in IRAN </b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2613ijci01.pdf">Pdf</a>&nbsp;]<br>
+<span>Hadi Sefidgar and S. Asghar Gholamian, Babol University of Technology, Iran</span></p></td></tr>
+
+<tr><td><p><b>Semantic Web: Information Retrieval from World Wide Web  </b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2613ijci02.pdf">Pdf</a>&nbsp;]<br>
+<span>Javad Pashaei Barbin and Isa Maleki, Islamic Azad University, Iran</span></p></td></tr>
+
+
 <h4><a name="oct">October 2013, Volume 2, Number 5</a></h4>
 <table class="show" align="center" width="100%" >
 <tr><td><p><b>An Efficient Method for Recognizing the Low Quality Fingerprint Verification by Means of Cross Correlation</b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2513ijci01.pdf">Pdf</a>&nbsp;]<br>
