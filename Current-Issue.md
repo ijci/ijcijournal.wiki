@@ -1,3 +1,25 @@
+<h4><a name="feb" id="feb">February 2014, Volume 3, Number 1</a></h4>
+<table align="center" width="100%">
+  <tbody>
+    <tr>
+      <td><p><strong>A Survey on Privacy Preserving Data Publishing</strong> [ <a href="http://airccse.org/journal/ijci/papers/3114ijci01.pdf">Pdf</a> ]<br />
+        S.Gokila and P.Venkateswari, Erode Sengunthar Engineering College,India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong>Global Stabilization of a Class of Nonlinear System Based on Reduced-order State Feedback Control</strong> [ <a href="http://airccse.org/journal/ijci/papers/3114ijci02.pdf">Pdf</a> ]<br />
+        Chang-Zhong Chen, Tao Fan, Bang-Rong Wang, Dong-Ming Xie and Ping He, Sichuan University of Science &amp; Engineering, China</p></td>
+    </tr>
+    <tr>
+      <td><p><strong>An Efficient Algorithm for Sequence Generation in Data Mining</strong> [ <a href="http://airccse.org/journal/ijci/papers/3114ijci03.pdf">Pdf</a> ]<br />
+        S.Vijayarani and S.Deepa, Bharathiar University, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong>Translation of Sign Language Using Generic Fourier Descriptor and Nearest Neighbour</strong> [ <a href="http://airccse.org/journal/ijci/papers/3114ijci04.pdf">Pdf</a> ]<br />
+        Abidatul Izzah  and Nanik Suciati, Institute Teknology Sepuluh Nopember, Indonesia</p></td>
+    </tr>
+  </tbody>
+</table>
+
 <h4><a name="dec">December 2013, Volume 2, Number 6</a></h4>
 <table class="show" align="center" width="100%" >
 <tr><td><p><b>Suitable Wind Turbine Selection using Evaluation of Wind Energy Potential in IRAN </b> [&nbsp;<a href="http://airccse.org/journal/ijci/papers/2613ijci01.pdf">Pdf</a>&nbsp;]<br>
