@@ -1,3 +1,20 @@
+<h4><a name="Apr" id="feb">April 2014, Volume 3, Number 2</a></h4>
+<table align="center" width="100%">
+<tbody><tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3214ijci01.pdf">Cancer  Recognition  From  DNA  Microarray  Gene  Expression  Data  Using  Averaged One - Dependence  Estimators</a></b><br>
+<span>Shoon Lei Win, Zaw Zaw Htike, FaridahYusof, Ibrahim and A. Noorbatcha, International Islamic University Malaysia, Malaysia</span></p></td>
+</tr>
+<tr><td><p><b><a href="http://airccse.org/journal/ijci/papers/3214ijci02.pdf">Evaluation of  Network  Intrusion Detection Using Markov Chain</a></b><br>
+<span>S.Brindasri  and  K.Saravanan, Erode Sengunthar Engineering College, India</span></p></td></tr>
+
+<tr><td><p><b><a href="http://airccse.org/journal/ijci/papers/3214ijci03.pdf">Generalized Synchronization of Nonlinear Oscillators Via OPCL Coupling </a></b><br>
+<span>Amit Mondal<sup>1</sup> and Nurul Islam<sup>2</sup>, <sup>1</sup>Jafarpur Kashinath High School, India and <sup>2</sup> Ramakrishna Mission Residential College, India</span></p></td></tr>
+
+<tr><td><p><b><a href="http://airccse.org/journal/ijci/papers/3214ijci04.pdf">Possibility Fuzzy C-Means Clustering for Expression Invariant Face Recognition</a></b><br>
+<span>Aruna Bhat, Indian Institutes of Technology, India</span></p></td>
+</tr>
+
+</tbody>
+</table>
 <h4><a name="feb" id="feb">February 2014, Volume 3, Number 1</a></h4>
 <table align="center" width="100%">
   <tbody>
