@@ -1,13 +1,13 @@
 <h4><a name="Jun" id="Jun">June 2014, Volume 3, Number 3</a></h4>
 <table align="center" width="100%">
-<tbody><tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3314ijci01.pdf">Classifier Fusion Method to Recognize Handwritten Persian Numerals</a></b></br>
+<tbody><tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3314ijci01.pdf">Classifier Fusion Method to Recognize Handwritten Persian Numerals</a></b><br/>
 <span>Reza Azad<sup>1</sup>, Babak Azad<sup>2</sup>, Iraj Mogharreb<sup>3</sup> and Shahram Jamali<sup>2</sup>, <sup>1</sup>Shahid Rajaee Teacher Training University, Iran, <sup>2</sup>University of Mohaghegh Ardabili, Iran and <sup>3</sup>Ardabil Branch Islamic Azad University, Iran.</span></p></td>
 </tr>
-<tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3314ijci02.pdf">Intelligent Analysis of the Effect of Internet System in Society</a></b></br>
+<tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3314ijci02.pdf">Intelligent Analysis of the Effect of Internet System in Society</a></b><br/>
 <span>Rashmi Chahar, Ashish Chandiok and D. K. Chaturvedi, Dayalbagh Educational Institute, India</span></p></td>
 </tr>
 </tr>
-<tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3314ijci03.pdf">Application of Fuzzy Logic for User Classification in Personalized Web Search</a></b></br>
+<tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3314ijci03.pdf">Application of Fuzzy Logic for User Classification in Personalized Web Search</a></b><br/>
 <span>S. Sendhilkumar, K. Selvakumar and G.S. Mahalakshmi , Anna University, India</span></p></td>
 </tr></tbody>
 </table>
