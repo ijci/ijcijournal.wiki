@@ -1,4 +1,4 @@
-<h4><a name="Jun" id="Jun">June 2014, Volume 3, Number 3</a></h4>
+<h4><a name="Jun" id="feb">June 2014, Volume 3, Number 3</a></h4>
 <table align="center" width="100%">
 <tbody><tr><td><p><b> <a href="http://airccse.org/journal/ijci/papers/3314ijci01.pdf">Classifier Fusion Method to Recognize Handwritten Persian Numerals</a></b></br>
 <span>Reza Azad<sup>1</sup>, Babak Azad<sup>2</sup>, Iraj Mogharreb<sup>3</sup> and Shahram Jamali<sup>2</sup>, <sup>1</sup>Shahid Rajaee Teacher Training University, Iran, <sup>2</sup>University of Mohaghegh Ardabili, Iran and <sup>3</sup>Ardabil Branch Islamic Azad University, Iran.</span></p></td>
