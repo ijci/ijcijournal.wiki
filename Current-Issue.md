@@ -4,7 +4,7 @@
     <tr>
       <td><p><strong><a href="http://airccse.org/journal/ijci/papers/3414ijci01.pdf">An Intrusion Detection Algorithm for AMI Systems Based on SVM and PCA</a> </strong>  < br />
         </p>
-        <p>Sara Pourfallah1, Amir H. Jafari2, Hadi S. Shahhoseini2 and Mitra oleyaeyan1, 1Iran University of Science and Technology, Iran and2Iran University of Science and Technology, Iran</p></td>
+        <p>Sara Pourfallah<sup>1, Amir H. Jafari2, Hadi S. Shahhoseini2 and Mitra oleyaeyan1, 1Iran University of Science and Technology, Iran and2Iran University of Science and Technology, Iran</p></td>
     </tr>
     <tr>
       <td><p><strong><a href="http://airccse.org/journal/ijci/papers/3414ijci02.pdf">Integral Imaging Three-Dimensional (3D) Display with Wide-Viewing Angle Using Multiple Illuminations </a></strong>  <br />
