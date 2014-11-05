@@ -1,3 +1,33 @@
+<h4>October 2014, Volume 3, Number 5</h4>
+<table width="100%" align="center">
+<tbody>
+<tr>
+<td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa01.pdf">An Improved Ant Colony Algorithm Based on 3-Opt and Chaos for Travelling Salesman Problem </a></strong></p>
+  <p>Qingping Yu, Xiaoming You and Sheng Liu, Shanghai University of Engineering Science, China</p></td>
+</tr>
+<tr>
+<td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa02.pdf"> A First Response Microcontroller Based Digital Radiation Survey Meter Using Scintillation Detector </a></strong>
+  
+  </p>
+  <p>M.A.A. Mashud1, S.M.S. Hossain2, M.S. Hossain1, M.A. Razzaque1 and M.S. Islam3, 1Islamic University, Bangladesh, 2Govt. B.L. College, Bangladesh and 3Gono Bishwabidyalay, Bangladesh</p></td>
+</tr>
+<tr>
+<td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa03.pdf">Simple Practice Based on the Platform Design for Smart TV & N-Screen Services in Open Cloud Environmen</a></strong></p>
+  <p>
+   JuByoung Oh<sup>1</sup> and Ohseok Kwon<sup>2</sup>, 1Koino, Inc., Korea and 2Chungnam National University, Korea</p></td>
+</tr>
+<tr>
+<td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa04.pdf">Continental Division of Load and Balanced Ant Family(Baf) Algorithm for Load Balancing on Public Cloud </a></strong>
+  
+  </p>
+  <p>Anisaara Nadaph and Vikas Maral, K.J College of Engineering and Management Research, India</p></td>
+</tr>
+
+
+</tbody>
+</table>
+
+
 <h4><a name="aug" id="aug">August 2014, Volume 3, Number 4</a></h4>
 <table align="center" width="100%">
   <tbody>
