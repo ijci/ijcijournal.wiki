@@ -14,7 +14,7 @@
 <tr>
 <td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa03.pdf">Simple Practice Based on the Platform Design for Smart TV & N-Screen Services in Open Cloud Environmen</a></strong></p>
   <p>
-   JuByoung Oh<sup>1</sup> and Ohseok Kwon<sup>2</sup>, 1Koino, Inc., Korea and 2Chungnam National University, Korea</p></td>
+   JuByoung Oh<sup>1</sup> and Ohseok Kwon<sup>2</sup>, <sup>1</sup>Koino, Inc., Korea and <sup>2</sup>Chungnam National University, Korea</p></td>
 </tr>
 <tr>
 <td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa04.pdf">Continental Division of Load and Balanced Ant Family(Baf) Algorithm for Load Balancing on Public Cloud </a></strong>
