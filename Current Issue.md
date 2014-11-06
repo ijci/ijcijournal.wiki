@@ -9,7 +9,7 @@
 <td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa02.pdf"> A First Response Microcontroller Based Digital Radiation Survey Meter Using Scintillation Detector </a></strong>
   
   </p>
-  <p>M.A.A. Mashud1, S.M.S. Hossain2, M.S. Hossain1, M.A. Razzaque1 and M.S. Islam3, 1Islamic University, Bangladesh, 2Govt. B.L. College, Bangladesh and 3Gono Bishwabidyalay, Bangladesh</p></td>
+  <p>M.A.A. Mashud<sup>1</sup>, S.M.S. Hossain<sup>2</sup>, M.S. Hossain<sup>1</sup>, M.A. Razzaque<sup>1</sup> and M.S. Islam<sup>3</sup>, 1Islamic University, Bangladesh, 2Govt. B.L. College, Bangladesh and 3Gono Bishwabidyalay, Bangladesh</p></td>
 </tr>
 <tr>
 <td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa03.pdf">Simple Practice Based on the Platform Design for Smart TV & N-Screen Services in Open Cloud Environmen</a></strong></p>
