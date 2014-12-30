@@ -1,6 +1,7 @@
 <body>
 <a href="http://airccse.org/journal/ijci/index.html>
 <h2><font color="#0000CC">International Journal on Cybernetics & Informatics ( IJCI)</font></a></h2>
+<P>  ISSN : 2277 - 548X (Online) ; 2320 - 8430 (Print)</p>
 <h3><font color="#990000">Scope &amp; Topics</font></h3>
 <p align="left">IJCI is an open access peer- reviewed journal that focuses on the areas related to cybernetics which is information, control and system theory, understands the design and function of any system and the relationship among these applications. This journal aims to provide a platform for exchanging ideas in new emerging trends that needs more focus and exposure and will attempt to publish proposals that strengthen our goals.</p>
 <p align="justify">Topics of interest include but are not limited to, the following</p>
