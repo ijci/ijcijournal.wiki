@@ -2,14 +2,14 @@
 <table class="show" style="height: 154px;" width="710" align="center">
 <tbody>
 <tr>
-<td><a href="http://airccse.org/journal/ijci/papers/3614ijci01.pdf"><b>PC Guided Automatic Vehicle System</b> </a>
+<td><a href="http://airccse.org/journal/ijci/papers/3614ijci01.pdf">PC Guided Automatic Vehicle System</a></strong></p>
 
-M.A.A. Mashud, M. R. Hossain, Mustari Zaman and M.A. Razzaque, Rajshahi University, Bangladesh</td>
+<p>M.A.A. Mashud, M. R. Hossain, Mustari Zaman and M.A. Razzaque, Rajshahi University, Bangladesh</p></td>
 </tr>
 <tr>
-<td><a href="http://airccse.org/journal/ijci/papers/3614ijci02.pdf"><b>A Study of Index Poisoning in Peer-To-Peer File Sharing Systems</b></a>
+<td><a href="http://airccse.org/journal/ijci/papers/3614ijci02.pdf">A Study of Index Poisoning in Peer-To-Peer File Sharing Systems</a></strong></p>
 
-Quan Yuan, Aaron Little, Maggie Kabore and Youssouf Kabore, University of Texas of the Permian Basin, US</td>
+<p>Quan Yuan, Aaron Little, Maggie Kabore and Youssouf Kabore, University of Texas of the Permian Basin, US</p></td>
 </tr>
 </tbody>
 </table>
