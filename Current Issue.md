@@ -3,10 +3,12 @@
 <tbody>
 <tr>
 <td><a href="http://airccse.org/journal/ijci/papers/3614ijci01.pdf"><b>PC Guided Automatic Vehicle System</b> </a>
+
 M.A.A. Mashud, M. R. Hossain, Mustari Zaman and M.A. Razzaque, Rajshahi University, Bangladesh</td>
 </tr>
 <tr>
 <td><a href="http://airccse.org/journal/ijci/papers/3614ijci02.pdf"><b>A Study of Index Poisoning in Peer-To-Peer File Sharing Systems</b></a>
+
 Quan Yuan, Aaron Little, Maggie Kabore and Youssouf Kabore, University of Texas of the Permian Basin, US</td>
 </tr>
 </tbody>
