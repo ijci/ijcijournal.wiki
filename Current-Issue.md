@@ -1,3 +1,28 @@
+<h4><a name="feb" id="feb">February 2015, Volume 4, Number 1</a></h4>
+<table align="center" width="100%">
+  <tbody>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4115ijci01.pdf">Evaluation of Models for Predicting User’s Next Request in Web Usage Mining</a></strong>  <br />
+        Bhawna Nigam<sup>1</sup>, Sanjiv Tokekar<sup>1</sup> and Suresh Jain<sup>2</sup>, <sup>1</sup>Institute of Engineering &amp; Technology, India and <sup>2</sup>Institute of Engineering Management &amp; Research, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4115ijci02.pdf">Comparative Analysis of Association Rule Generation Algorithms in Data Streams </a> </strong><br />
+        S. Vijayarani and R. Prasannalakshmi, Bharathiar University, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4115ijci03.pdf">Techniques for Detection of Solitary Pulmonary Nodules in Human Lung and Their Classifications -A Survey</a></strong>  <br />
+        Bhavanishankar .K and M.V.Sudhamani, RNS Institute of Technology, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4115ijci04.pdf">Maneuvering Target Track Prediction Model</a></strong> <br />
+        Qingping Yu, Xiaoming You and Sheng Liu, Shanghai University of Engineering Science, China</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4115ijci05.pdf">Some Results on Fuzzy Soft Multi Sets</a></strong>   <br />
+        Anjan Mukherjee<sup>1</sup> and Ajoy Kanti Das<sup>2</sup>, <sup>1</sup>Tripura University, India and <sup>2</sup>CV-College, India</p></td>
+    </tr>
+  </tbody>
+</table>
 <h4><a name="dec"></a>December 2014, Volume 3, Number 6</h4>
 <table class="show" style="height: 154px;" width="710" align="center">
 <tbody>
