@@ -1,3 +1,116 @@
+<h4><a name="apr" id="apr">April 2015, Volume 4, Number 2</a></h4>
+<table align="center" width="100%">
+  <tbody>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci01.pdf">Numerical Analysis of Door Closing Velocity for a Passenger Car</a></strong>  <br />
+        Navalkumar Kavthekar and Avinash Badadhe, Rajarshi Shahu College of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci02.pdf">Security Considerations in a Marine Communication Network for Fishermen </a></strong>  <br />
+        Dhaneesh B Nair, Dhanesh Raj and Sethuraman Rao, Amrita School of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci03.pdf">Luis: A Light Weight User Identification Scheme for Smartphones</a></strong>  <br />
+        Sanju Xaviar, Kalyan Sasidhar and Preeja Pradeep, Amrita Vishwa Vidyapeetham, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci04.pdf">Feature Selection Using Fisher's Ratio Technique for Automatic Speech Recognition</a></strong> <br />
+        Sarika Hegde<sup>1</sup> and Surendra Shetty<sup>2</sup>, <sup>1</sup>NITTE Mahalinga Adyanthaya Memorial Institute of Technology and <sup>2</sup>K. K. Achary, Yenepoya University, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci05.pdf">PdfEfficient Energy Utilization Path Algorithm in Wireless Sensor Networks</a></strong>  <br />
+        K.Ramanan, Sathyabama University and E.Baburaj, Narayanaguru College of Engineering&amp;Technology, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci06.pdf">Design and Analysis of Dump Body on Three Wheeled Auto Vehicle</a></strong>   <br />
+        K.Radhakrishna, S. Srinivasa Rao and B.Sudhakara Rao, Koneru Lakshmaiah, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci07.pdf">A Multi-Objective Based Evolutionary Algorithm and Social Network Analysis Approach for Dynamic Job Shop Scheduling Problem</a></strong> <br />
+        V.K.Manupati, N.Arudhra, P.Vigneshwar, D.RajaShekar and M.Yaswanth, KL University, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci08.pdf"> Control Strategy of Prosthetic Leg Using Smart Device</a></strong> <br />
+        Y.Kalyana Chakravarthy, A. Siva Kumar, K.Susmitha, D.Tarun and A.Srinath, Koneru Lakshmaiah, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci09.pdf">Analysis Of Anthocnet And Aodv Performance Using Ns2</a></strong> <br />
+        Y. Lakshmi Prasanna and P. Chenna Reddy, Jawaharlal Nehru Technological University Anantapur College of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci10.pdf">Comparison of Aodv and Anthocnet in Static Wireless Network</a></strong>  <br />
+        R. Anusha and P. Chenna Reddy, Jawaharlal Nehru Technological University Anantapur College of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci11.pdf">Tcp Reno, Sack And Vegas Performance Analysis</a></strong><br />
+        B. Aruna kumari and P. Chenna reddy, Jawaharlal Nehru Technological University Anantapur College of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci12.pdf">Application of Classical Encryption Techniques for Securing Data- A Threaded Approach</a></strong> <br />
+        Raghu and Ravishankar, Government Engineering College, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci13.pdf">Near Field Communication (NFC) Technology: A Survey</a> </strong> <br />
+        Anusha Rahul, Gokul Krishnan, Unni Krishnan and Sethuraman Rao, Amrita Vishwa Vidyapeetham, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci14.pdf">A Survey of the State of the Art in Zigbee</a></strong><br />
+        Jobina Mary Varghese, Nibi K V, Vijo T Varghese and Sethuraman Rao, Amrita Vishwa Vidyapeetham, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong> <a href="http://airccse.org/journal/ijci/papers/4215ijci15.pdf">A Comparative Analysis and Applications of Multi Wavelet Transform in Image Denoising</a></strong> <br />
+        Smriti Bhatnagar and R.C.Jain, Jaypee Institute of Information Technology, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong> <a href="http://airccse.org/journal/ijci/papers/4215ijci16.pdf">A Universal ICT Device Controller for the Visually Challenged</a></strong> <br />
+        Suraj R, Dilraj N and Sethuraman Rao, Amrita University, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci17.pdf">RF Based Talking Signage for Blind Navigation</a></strong> <br />
+        Aswathy V R, Dilraj. N and Sethuraman Rao, Amrita Vishwa Vidyapeetham, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong> <a href="http://airccse.org/journal/ijci/papers/4215ijci18.pdf">Placement Of Energy Aware Wireless Mesh Nodes For E-Learning In Green Campuses</a></strong>  <br />
+        Alamelu Nachiappan<sup>1</sup>, G.Merlin Sheeba<sup>2</sup>, P.H.Pavan Kumar<sup>2</sup> and Prateek2, 1Pondicherry Engineering College, India and2Sathyabama University, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci19.pdf">Survey of Conventional &amp; New Generation Advanced D.C. Braking System of 3-Phase Squirrel Cage Induction Motor with Vfd</a></strong>   <br />
+        Deepak Kotkar<sup>1</sup>, Upama Bose<sup>2</sup>, Atul Gupta<sup>3</sup>, R. Rajamanickam<sup>3</sup> and Sneha Sankar<sup>2</sup>, <sup>1</sup>Veermata Jijabai Technological Institute, India, <sup>2</sup>VIT University, India and<sup>3</sup>Larsen &amp; Toubro, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci20.pdf">Clustering Based Attribute subset Selection using Fast Algorithm</a></strong>  <br />
+        Suresh Laxman Ushalwar and M.B. Nagori, Government College of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci21.pdf">Automatic Logo Extraction from Document Imgaes</a></strong>  <br />
+        Umesh D.Dixit and M.S.Shirdhonkar, B.L.D.E.A's V.P. Dr.P.G.Halakatti College of Engineering and Technology, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci22.pdf">Comprehensive Study of Acoustic Channel Models for Underwater Wireless Communication Networks</a></strong>   <br />
+        S Anandalatchoumy and G Sivaradje, Pondicherry Engineering College, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci23.pdf">Optimisation Based on Simulation: A Patient Asmission Scheduling Problem In A Radiology Department Case Study</a></strong> <br />
+        V.K.Manupati, G.Mourya Teja, Zakir Hussain S K, Y.Sandeep and A.Akhil Varma, KL University, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci24.pdf">Classification of Diabetes Retina Images Using Blood Vessel Area</a></strong>   <br />
+        A.S.Jadhav and Pushpa B Patil, B.L.D.E.A's V.P. Dr.P.G.Halakatti College of Engineering and Technology, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci25.pdf">A Survey on Document Image Analysis and Retrieval System</a></strong>  <br />
+        Umesh D. Dixit and M. S. Shirdhonkar, B.L.D.E.A's V.P. Dr.P.G.Halakatti College of Engineering and Technology, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci26.pdf">Efficient Data Retrieval From Cloud Storage Using Data Mining Technique</a> </strong><br />
+        D.Pratiba, G.Shobha and Vijaya Lakshmi.P.S, Rashtreeya Vidyalaya College of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci27.pdf">A Fault Diagnosis Method Based on Semi - Supervised Fuzzy C - Means Cluster Analysis</a> </strong>  <br />
+        Su-Qun Caoand Limin Luo<sup>1</sup>, Xinggang Ma<sup>2</sup>, Youfu Zhang<sup>3</sup> and Fupeng Yi<sup>1</sup>, <sup>1</sup>Southeast University, China, <sup>2</sup>Huai’an Hospital of Xuzhou Medical College, China, <sup>3</sup>Beijing University of Posts and Telecommunications, China and <sup>4</sup>Huaiyin Institute of Technology, China</p></td>
+    </tr>
+  </tbody>
+</table>
 <h4><a name="feb" id="feb">February 2015, Volume 4, Number 1</a></h4>
 <table align="center" width="100%">
   <tbody>
