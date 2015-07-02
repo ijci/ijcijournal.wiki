@@ -1,3 +1,28 @@
+<h4><a name="apr" id="apr">June 2015, Volume 4, Number 3</a></h4>
+<table align="center" width="100%">
+  <tbody>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4315ijci01.pdf">Scrutiny of Broadcasting Protocols in Vanet</a></strong>  <br />
+       Rohini Nere and Uma Nagaraj, Maharashtra Academy of Engineering Academy of Engineering, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4315ijci02.pdf">A Survey of Language – Detection, Font – Detection and Font – Conversion Systems for Indian Languages </a></strong>  <br />
+        Preetpal Kaur Buttar and Jaswinder Kaur, Sant Longowal Institute of Engineering and Technology, India</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4315ijci03.pdf">State Estimation for Gene Regulatory Networks with Sampled Output Measurements and Time – Varying Delays</a></strong>  <br />
+        Amir Hossein Abolmasoumi<sup>1</sup> and Mohammad Mohammadian <sup>2</sup>, <sup>1</sup>Arak University, Iran and <sup>2</sup>Tarbiat Modares University, Iran</p></td>
+    </tr>
+    <tr>
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4315ijci04.pdf">Employing the Categories of Wikipedia in the Task of Automatic Documents Clustering </a></strong> <br />
+        Abdullah Bawakid, University of Jeddah, Saudi Arabia</p></td>
+    </tr>
+    
+    </tr>
+  </tbody>
+
+
+
 <h4><a name="apr" id="apr">April 2015, Volume 4, Number 2</a></h4>
 <table align="center" width="100%">
   <tbody>
