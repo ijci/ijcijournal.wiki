@@ -47,4 +47,4 @@ Publication Dat : Determined by the Editor-in-Chief
 
 &nbsp;
 
-For other details please visit<a href="http://airccse.org/journal/ijci/index.html"><strong>http://airccse.org/journal/ijci/index.html</strong></a>
+For other details please visit <a href="http://airccse.org/journal/ijci/index.html"><strong>http://airccse.org/journal/ijci/index.html</strong></a>
