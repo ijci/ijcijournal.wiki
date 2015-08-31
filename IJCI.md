@@ -35,7 +35,7 @@
 </ul>
 <span style="color:#339966;"><strong>Paper Submission</strong></span>
 
-<p align="justify">Authors are invited to submit papers for this journal through E-mail: ijcijournal@yahoo.com (or) ijcijournal@airccse.org. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
+<p align="justify">Authors are invited to submit papers for this journal through E-mail: <a href="ijcijournal@yahoo.com">ijcijournal@yahoo.com</a> (or) <a href="ijcijournal@airccse.org">ijcijournal@airccse.org.</a> Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal.</p>
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
