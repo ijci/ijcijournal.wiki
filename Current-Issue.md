@@ -1,3 +1,16 @@
+<h4><a name="aug"></a>August 2015, Volume 4, Number 4</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://airccse.org/journal/ijci/papers/4415ijci01.pdf" target="_blank">NFC: Advantages, Limits and Future Scope</a></b>
+Garima Jain and Sanjeet Dahiya, YMCA University of Science and Technology, India</td>
+</tr>
+<tr>
+<td><b><a href="http://airccse.org/journal/ijci/papers/4415ijci02.pdf" target="_blank">Data Mining Classification Algorithms for Kidney Disease Prediction</a></b>
+S. Vijayarani and S.Dhayanand, Bharathiar University, India</td>
+</tr>
+</tbody>
+</table>
 <h4><a name="apr" id="apr">June 2015, Volume 4, Number 3</a></h4>
 <table align="center" width="100%">
   <tbody>
