@@ -1,3 +1,17 @@
+<h4><a name="aug"></a>October 2015, Volume 4, Number 5</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijci/V4N5/4515ijci01.pdf" target="_blank">A Comparison of Various Type of Soft Compatible Maps and Common Fixed Point Theorem - II</a></b>
+Sumit Mohinta, Sudhir Memorial Institute and T. K. Samanta, Uluberial College, India</td>
+</tr>
+<tr>
+<td><b><a href="http://aircconline.com/ijci/V4N5/4515ijci02.pdf" target="_blank">G-Deec: Gateway Based Multi-Hop Distributed Energy Efficient Clustering Protocol For Wireless Sensor Networks</a></b>
+Sheenam, Punjabi University, India</td>
+</tr>
+</tbody>
+</table>
+
 <h4><a name="aug"></a>August 2015, Volume 4, Number 4</h4>
 <table class="show" width="100%" align="center">
 <tbody>
