@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline : December 25, 2015</li>
-	<li>Acceptance Notification : January 25, 2016</li>
-	<li>Final Manuscript Due : February 02, 2016</li>
+	<li>Submission Deadline :January 12, 2016</li>
+	<li>Acceptance Notification : February 12, 2016</li>
+	<li>Final Manuscript Due : February 20, 2016</li>
 </ul>
 Publication Dat : Determined by the Editor-in-Chief
 
