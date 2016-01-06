@@ -1,3 +1,27 @@
+<h4><a name="aug"></a>December 2015, Volume 4, Number 6</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><b><a href="http://aircconline.com/ijci/V4N6/4615ijci01.pdf" target="_blank">Usability of Web Sites Addressing Technology Based Caser (Classroom Assessment Strategies, Equipments and Resources)</a></b><br>
+Sushma Rani, Banasthali University, India</td>
+</tr>
+<tr>
+<td><b><a href="http://aircconline.com/ijci/V4N6/4615ijci02.pdf" target="_blank">Comparative Analysis of Anomaly Based Web Attack Detection Methods</a></b><br>
+Achin Jain and Vanita Jain, Bharati Vidyapeeth College of Engineering, India
+</td>
+</tr>
+<tr>
+<td><b><a href="http://aircconline.com/ijci/V4N6/4615ijci03.pdf" target="_blank">Template Matching Technique for Searching Words in Document Images</a></b><br>
+S.Vijayarani and A.Sakila, Bharathiar University, India</td>
+</tr>
+<tr>
+<td><b><a href="http://aircconline.com/ijci/V4N6/4615ijci04.pdf" target="_blank">Intrusion Detection in Multitier Web Applications Using Doubleguard</a></b><br>
+Neha A. Mohadikar and M. V. Nimbalkar, Sinhgad College of Engineering, India
+</td>
+</tr>
+</tbody>
+</table>
+
 <h4><a name="aug"></a>October 2015, Volume 4, Number 5</h4>
 <table class="show" width="100%" align="center">
 <tbody>
