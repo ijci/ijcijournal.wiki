@@ -1,3 +1,9 @@
+<h3><strong><span style="color: #008000;">June 2016, Volume 5, Number 3</span>
+</strong></h3>
+</strong><a href="http://aircconline.com/ijci/V5N3/5316ijci01.pdf" target="_blank">Controlling of Depth of Dopant Diffusion Layer in a Material by Time Modulation of Diffusion Coefficient</a><br>
+E. L. Pankratov and E. A. Bulaeva, Nizhny Novgorod State University, Russia<br><br>
+
+
 <h3><strong><span style="color: #008000;">April 2016, Volume 5, Number 2</span>
 </strong></h3>
 </strong><a href="http://aircconline.com/ijci/V5N2/5216ijci01.pdf" target="_blank">Invivo Pattern Recognition and Digital Image Analysis Shear Stress Distribution in Human Eye</a><br>
