@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline : August 06, 2016</li>
-	<li>Acceptance Notification : September 06, 2016</li>
-	<li>Final Manuscript Due : September 14, 2016</li>
+	<li>Submission Deadline : August 20, 2016</li>
+	<li>Acceptance Notification :September 20, 2016</li>
+	<li>Final Manuscript Due : September 28, 2016</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
