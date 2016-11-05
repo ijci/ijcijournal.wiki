@@ -1,3 +1,9 @@
+<h3><strong><span style="color: #008000;">October 2016, Volume 5, Number 5</span>
+</strong></h3>
+</strong><a href="http://aircconline.com/ijci/V5N5/5516ijci01.pdf" target="_blank">EEG Signal Identification Using Single-Layer Neural Network </a><br>
+Quang Chuyen Lam<sup>1</sup> and Luong Anh Tuan Nguyen<sup>2</sup> and Huu Khuong Nguyen<sup>2</sup>, <sup>1</sup>Ho Chi Minh City Industry and Trade College, Vietnam and <sup>2</sup>Ho Chi Minh City University of Transport, Vietnam<br><br>
+
+
 <h3><strong><span style="color: #008000;">June 2016, Volume 5, Number 3</span>
 </strong></h3>
 </strong><a href="http://aircconline.com/ijci/V5N3/5316ijci01.pdf" target="_blank">Controlling of Depth of Dopant Diffusion Layer in a Material by Time Modulation of Diffusion Coefficient</a><br>
