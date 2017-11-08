@@ -1,3 +1,14 @@
+<h4><a name="oct">October 2017, Volume 6, Number 3/4/5</a></h4>
+<table align="center" width="100%">
+  <tbody>
+    <tr>
+      <td><p><strong><a href="http://aircconline.com/ijci/V6N5/6517ijci01.pdf">Detection of Wordpress Content Injection Vulnerability</a></strong> <br>
+        Md. Maruf Hassan, Kaushik Sarker, Saikat Biswas and Md. Hasan Sharif, Daffodil International University, Bangladesh</p></td>
+    </tr>
+  </tbody>
+</table>
+<br>
+
 <h3><strong><span style="color: #008000;">October 2016, Volume 5, Number 5</span>
 </strong></h3>
 </strong><a href="http://aircconline.com/ijci/V5N5/5516ijci01.pdf" target="_blank">EEG Signal Identification Using Single-Layer Neural Network </a><br>
