@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline   : November 18, 2017</li>
-	<li>Notification                   : December 18, 2017</li>
-	<li>Final Manuscript Due    :  December 26, 2017</li>
+	<li>Submission Deadline   :  December 02, 2017</li>
+	<li>Notification           :  January 02, 2018</li>
+	<li>Final Manuscript Due    : January 10, 2018</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
