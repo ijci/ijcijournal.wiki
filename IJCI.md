@@ -39,7 +39,7 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline   :   October 27, 2018/li>
+	<li>Submission Deadline   :   October 27, 2018</li>
 	<li>Notification           : November 27, 2018</li>
 	<li>Final Manuscript Due    : December 08, 2018</li>
 </ul>
