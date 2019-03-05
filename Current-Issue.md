@@ -1,3 +1,13 @@
+<h4><a name="aug"></a>February 2019, Volume 8, Number 1</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/ijci/V8N1/8119ijci01.pdf"target="_blank"><b>
+Hybrid Mortality Prediction Using Multiple Source Systems </b> </a><br>
+Isaac Mativo1, Yelena Yesha1, Michael Grasso2, Tim Oates1, Qian Zhu3, 1 Department of Computer Science, University of Maryland Baltimore County (UMBC), 2University of Maryland Baltimore (UMB) and 3Department of Information Systems, University of Maryland Baltimore County(UMBC)</td>
+</tr>
+</tbody>
+</table>
 <h4><a name="oct">October 2017, Volume 6, Number 3/4/5</a></h4>
 <table align="center" width="100%">
   <tbody>
