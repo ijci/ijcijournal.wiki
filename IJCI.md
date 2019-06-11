@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : June 08, 2019</li>
-	<li>Notification           : July 08,, 2019</li>
-	<li>Final Manuscript Due   : July 16, 2019</li>
+	<li>Submission Deadline    : June 22, 2019</li>
+	<li>Notification           : July 22,, 2019</li>
+	<li>Final Manuscript Due   : July 30, 2019</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
