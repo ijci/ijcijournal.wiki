@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : December 14, 2019</li>
-	<li>Notification           : January 14, 2020</li>
-	<li>Final Manuscript Due   : January 22, 2020</li>
+	<li>Submission Deadline    : December 22, 2019</li>
+	<li>Notification           : January 22, 2020</li>
+	<li>Final Manuscript Due   : January 30, 2020</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
