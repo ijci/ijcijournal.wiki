@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : June 13, 2020</li>
-	<li>Notification           : July 13, 2020</li>
-	<li>Final Manuscript Due   : July 21, 2020</li>
+	<li>Submission Deadline    : June 20, 2020</li>
+	<li>Notification           : July 20, 2020</li>
+	<li>Final Manuscript Due   : July 28, 2020</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
