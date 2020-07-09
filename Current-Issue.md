@@ -1,3 +1,13 @@
+<h4><a name="aug"></a>June 2020, Volume 9, Number 1/2/3</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/ijci/V9N3/9320ijci01.pdf"target="_blank"><b>
+An Analytical Analysis of Path Loss Models for Mobile Cellular Wireless Communications </b> </a><br>
+Md. Shariful Islam1*, Md. AshekRaihan Mahmud1, Md. Jashim Uddin1 and PallabKanti Podder2, 1Islamic University, Bangladesh, 2Pabna University of Science and Technology, Bangladesh</td>
+</tr>
+</tbody>
+</table>
 <h4><a name="aug"></a>February 2019, Volume 8, Number 1</h4>
 <table class="show" width="100%" align="center">
 <tbody>
