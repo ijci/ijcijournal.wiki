@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : May 22, 2021</li>
-	<li>Notification           : June 22, 2021</li>
-	<li>Final Manuscript Due   : June 30, 2021</li>
+	<li>Submission Deadline    : July 10, 2021</li>
+	<li>Notification           : August 10, 2021</li>
+	<li>Final Manuscript Due   : August 18, 2021</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
