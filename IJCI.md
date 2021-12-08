@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : November 27, 2021</li>
-	<li>Notification           : December 27, 2021</li>
-	<li>Final Manuscript Due   : January 08, 2022</li>
+	<li>Submission Deadline    : December 11, 2021</li>
+	<li>Notification           : January 11, 2022</li>
+	<li>Final Manuscript Due   : January 19, 2022</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
