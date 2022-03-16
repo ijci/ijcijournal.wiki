@@ -12,8 +12,61 @@ Darshankumar D.Billur1,Dr.Manu T.M2,
 1KLE College of Engineering & Technology, Chikodi,India, 2, KLE Institute of Technology, Hubli, India</td>
 </tr>
 
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci02.pdf"target="_blank"><b>
+Speaker Identification System Built on A Hybrid Model Through Different Feature Extraction Techniques-A Review </b> </a><br>
+N.KALADHARAN1,R.ARUNKUMAR2,
+1Government Polytechnic College, Theni, India, 2FEAT, Annamalai University, India</td>
+</tr>
 
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci03.pdf"target="_blank"><b>
+Speaker Identification System Built on A Hybrid Model Through Different Feature Extraction Techniques-A Review</b> </a><br>
+N.KALADHARAN1,R.ARUNKUMAR2,
+1Government Polytechnic College, Theni, India, 2FEAT, Annamalai University, India</td>
+</tr>
 
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci04.pdf"target="_blank"><b>
+An Effective Approach To Reduce The Standard Cell Local Utilization And Congestion Using TCL </b> </a><br>
+Savithri C.N, Akshaya.A, Pradeepa.K, Yuvashree.K
+Sri Sairam Engineering College, India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/abstract/10231ijci05"target="_blank"><b>
+Design of ALU using 2T XOR gate and Decoder </b> </a><br>
+Aiyyappu Surendra babu, Ashokkumar.N
+SreeVidyanikethan Engineering College, Tirupati ,India,</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci06.pdf"target="_blank"><b>
+Design of ALU using 2T XOR gate and Decoder </b> </a><br>
+Aiyyappu Surendra babu, Ashokkumar.N
+Sree Vidya nikethan Engineering College, Tirupati, India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci07.pdf"target="_blank"><b>
+Iot Based Monitoring of Farm using Node MCU </b> </a><br>
+Anitha Sethumadhavan,Janani Sakthivel,Nivetha Vridhagiri,Chitra Raman
+Sri Sairam Engineering College, Chennai,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci08.pdf"target="_blank"><b>
+Iot Based Monitoring of Farm using Node MCU</b> </a><br>
+Savithri C.N, Akshaya.A, Pradeepa.K, Yuvashree.K
+Sri Sairam Engineering College, India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci09.pdf"target="_blank"><b>
+Analysis of Reversible Water Marking Techniques and Asymmetric Cryptosystem using DIEC </b> </a><br>
+Ashlin Rushmi C A, Vinoth Kumar C
+Sri Sivasubramaniya Nadar College of Engineering, Chennai, India</td>
+</tr>
 
 <h4><a name="aug"></a>Volume 10, Number 1/2, May 2021</h4>
 <table class="show" width="100%" align="center">
