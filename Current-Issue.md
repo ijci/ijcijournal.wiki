@@ -7,6 +7,103 @@ Internet of Things (IoT) Based surgery with Innovative Combination of Artificial
 R.Samyuktha1,B.Gayathri2,
 1Dhanalakshmi Srinivasan Institute of Technology ,India, 2, Bishop Heber college,India</td>
 </tr>
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci02.pdf"target="_blank"><b>
+Crop Quality Prediction Using Ml And Neural Networks</b> </a><br>
+Kanakaveti Narasimha Dheeraj1, Goutham. R. J ,Arthi. L
+Sri Sairam Engineering College ,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10//10221ijci03.pdf"target="_blank"><b>
+Distracted Driver Behaviour Recognition with Computer Vision using Deep Convolutional Neural Network in Real World Application </b> </a><br>
+M. Ananthi1,Bharathram. P 2,Rahul Narayanan. L3
+1,2,3Sri Sairam Engineering College ,India,</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10//10221ijci04.pdf"target="_blank"><b>
+Efficient Detection of Phising Hyperlinks using Machine Learning </b> </a><br>
+Anshumaan Mishra,Fancy SRM Institute of Science and Technology, Kancheepuram ,India,</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci05.pdf"target="_blank"><b>
+Feature Extraction and Classification of Segmented ECG Signals Based on Radial Basis Function and Random Forest Methodology </b> </a><br>
+Rexy J1,Velmani P 2,Rajakumar T.C3 1Manonmanium Sundaranar University,India,2The M.D.T Hindu College,India,3St. Xavier’s College,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci06.pdf"target="_blank"><b>
+Comparative Analysis of Trust Establishment Model to Identify Malicious Nodes in SIoT </b> </a><br>
+Anciline JeniferJ,Piramu PreethikaS K
+Vels Institute of Science, Technology & Advanced Studies ( VISTAS ),India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci07.pdf"target="_blank"><b>
+A Novel Approach to Optimize Water and Fertilizers in Agriculture using IoT </b> </a><br>
+D.Louisa Mary1, M.Ramakrishnan2
+1St.Johns College,Tirunelveli,India,2Madurai Kamarajar University,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci08.pdf"target="_blank"><b>
+Segmentation of Visceral Adipose Tissue causing Central Obesity using Deep Learning on Abdominal MRI </b> </a><br>
+B Sudha Devi1,D.S Misbha2
+1,2, Nesamony Memorial Christian College, Marthandam, India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci09.pdf"target="_blank"><b>
+Block Chain in Fake Product Identification System Using QR Code </b> </a><br>
+Udhaya Nila,Abalin Luther,Aathi Vignesh
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci10.pdf"target="_blank"><b>
+Online MCA (Pok) </b> </a><br>
+M. Ahamed Fysal,P.Sahaya Jenitha,S.Ganapathy Subramanian
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci11.pdf"target="_blank"><b>
+FX Infrastructure Complaint Management System</b> </a><br>
+R.Samyuktha1,B.Gayathri2,
+1Dhanalakshmi Srinivasan Institute of Technology ,India, 2, Bishop Heber college,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci12.pdf"target="_blank"><b>
+Self Attendance using OTP in Android </b> </a><br>
+Lokesh,Sahaya Jenitha,Sivanesh
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci13.pdf"target="_blank"><b>
+Fx Calories Calculator & Fitness Advisor </b> </a><br>
+N.Shahul Ashfar,J.Abalin Lurther,L.Antro James
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci14.pdf"target="_blank"><b>
+Womens Safety Mobile App </b> </a><br>
+N. Ramesh Kannan,S.Sujitha,S.Ganapathy Subramanian
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci15.pdf"target="_blank"><b>
+FX Media(Campus Social Media) </b> </a><br>
+Robin,P.Sahaya Jenitha,Santhosh
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+
 </tbody>
 </table>
 
