@@ -1,3 +1,16 @@
+<h4><a name="aug"></a>Volume 10, Number 1/2, May 2021</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci01.pdf"target="_blank"><b>
+Internet of Things (IoT) Based surgery with Innovative Combination of Artificial Intelligence and Human Intelligence </b> </a><br>
+R.Samyuktha1,B.Gayathri2,
+1Dhanalakshmi Srinivasan Institute of Technology ,India, 2, Bishop Heber college,India</td>
+</tr>
+</tbody>
+</table>
+
+
 <h4><a name="aug"></a>June 2020, Volume 9, Number 1/2/3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
