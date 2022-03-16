@@ -1,3 +1,20 @@
+<h4><a name="aug"></a>June 2021, Volume 10, Number 3</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+
+<h4><a name="aug"></a>Volume 10, Number 3, June 2021</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci01.pdf"target="_blank"><b>
+Improving the efficiency of key frame extraction using hybrid motion vectors </b> </a><br>
+Darshankumar D.Billur1,Dr.Manu T.M2,
+1KLE College of Engineering & Technology, Chikodi,India, 2, KLE Institute of Technology, Hubli, India</td>
+</tr>
+
+
+
+
 <h4><a name="aug"></a>Volume 10, Number 1/2, May 2021</h4>
 <table class="show" width="100%" align="center">
 <tbody>
