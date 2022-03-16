@@ -199,11 +199,49 @@ Defending Virtual Gross System from Software GUSTY </b> </a><br>
 A.SUBASH,SAHAYA JENITHA,ALLEN STEVE
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci30.pdf"target="_blank"><b>
+Online Campus Selection Process</b> </a><br>
+K.Parvathi,S.Sujitha,Allen steve
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
 
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci31.pdf"target="_blank"><b>
+Dawn Symbo </b> </a><br>
+N.Anna lakshmi,P.Sahaya Jenitha,T.Marivjayakumar
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci32.pdf"target="_blank"><b>
+Online Auction System </b> </a><br>
+S.Kokila,J.AbalinLuther,T.Marivijayakumar
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci33.pdf"target="_blank"><b>
+Authentication of Unused Medicine Domination for NGOs </b> </a><br>
+J.Esther Jenslin,P.Sahaya Jenitha,S.Sri Selva Meenakshi
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci34.pdf"target="_blank"><b>
+Automated Access Communication System </b> </a><br>
+Uppliammal S,Stanley D,S.Sowmiya
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
+
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10221ijci35.pdf"target="_blank"><b>
+Brain Tumor Detection using Image Processing</b> </a><br>
+Nithyasree C,Stanley D,Subalakshmi K
+Francis Xavier Engineering college,Tirunelveli,India</td>
+</tr>
 </tbody>
 </table>
-
-
 <h4><a name="aug"></a>June 2020, Volume 9, Number 1/2/3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
