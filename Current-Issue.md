@@ -5,6 +5,7 @@
 <h4><a name="aug"></a>Volume 10, Number 3, June 2021</h4>
 <table class="show" width="100%" align="center">
 <tbody>
+<table>
 <tr>
 <td><a href="https://ijcionline.com/paper/10/10321ijci01.pdf"target="_blank"><b>
 Improving the efficiency of key frame extraction using hybrid motion vectors </b> </a><br>
@@ -67,7 +68,8 @@ Analysis of Reversible Water Marking Techniques and Asymmetric Cryptosystem usin
 Ashlin Rushmi C A, Vinoth Kumar C
 Sri Sivasubramaniya Nadar College of Engineering, Chennai, India</td>
 </tr>
-
+</tbody>
+</table>
 <h4><a name="aug"></a>Volume 10, Number 1/2, May 2021</h4>
 <table class="show" width="100%" align="center">
 <tbody>
