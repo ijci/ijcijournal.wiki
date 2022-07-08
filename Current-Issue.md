@@ -1,3 +1,13 @@
+<h4><a name="aug"></a>June 2022, Volume 11, Number 3</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<table>
+<tr>
+<td><a href="https://ijcionline.com/paper/10/10321ijci01.pdf"target="_blank"><b>
+Some Insights from Alan Turing's Artificial Cognition Research </b> </a><br>
+Tunc Guven Kaya, Cognitive Science METU, Turkey</td>
+</tr>
+
 <h4><a name="aug"></a>June 2021, Volume 10, Number 3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
