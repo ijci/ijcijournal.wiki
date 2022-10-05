@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : September 17, 2022</li>
-	<li>Notification           : October 17, 2022</li>
-	<li>Final Manuscript Due   : October 25, 2022</li>
+	<li>Submission Deadline    : October 08, 2022</li>
+	<li>Notification           : October 25, 2022</li>
+	<li>Final Manuscript Due   : October 28, 2022</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
