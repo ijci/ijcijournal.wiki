@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : May 06, 2023</li>
-	<li>Notification           : June 06, 2023</li>
-	<li>Final Manuscript Due   : June 13, 2023</li>
+	<li>Submission Deadline    : August 12, 2023</li>
+	<li>Notification           :  August 26, 2023</li>
+	<li>Final Manuscript Due   :  August 28, 2023</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
