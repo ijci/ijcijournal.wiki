@@ -39,7 +39,7 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : September 03, 2023</li>
+	<li>Submission Deadline    : September 10, 2023</li>
 	<li>Notification           : October 03, 2023</li>
 	<li>Final Manuscript Due   : October 10, 2023</li>
 </ul>
