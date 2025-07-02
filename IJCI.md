@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : June 21, 2025</li>
-	<li>Notification           : July 21, 2025</li>
-	<li>Final Manuscript Due   : July 28, 2025</li>
+	<li>Submission Deadline    : July 06, 2025</li>
+	<li>Notification           : August 06, 2025</li>
+	<li>Final Manuscript Due   : August 13, 2025</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
