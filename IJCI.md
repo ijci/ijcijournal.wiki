@@ -39,7 +39,7 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : August 02, 2025</li>
+	<li>Submission Deadline    : August 09, 2025</li>
 	<li>Notification           : August 25, 2025</li>
 	<li>Final Manuscript Due   : August 28, 2025</li>
 </ul>
