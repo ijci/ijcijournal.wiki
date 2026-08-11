@@ -39,9 +39,9 @@
 
 <span style="color:#339966;"><strong>Important Dates</strong></span>
 <ul>
-	<li>Submission Deadline    : August 01, 2026</li>
-	<li>Notification           : August 24, 2026</li>
-	<li>Final Manuscript Due   : August 28, 2026</li>
+	<li>Submission Deadline    : August 15, 2026</li>
+	<li>Notification           : August 26, 2026</li>
+	<li>Final Manuscript Due   : August 29, 2026</li>
 </ul>
 Publication Date : Determined by the Editor-in-Chief
 
