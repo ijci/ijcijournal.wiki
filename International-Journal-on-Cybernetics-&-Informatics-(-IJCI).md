@@ -41,9 +41,13 @@ Authors are invited to submit papers for this journal through E-mail: [ijcijourn
 Important Dates
 
 Submission Deadline : September 20, 2026
+
 Notification :October 19, 2026
+
 Final Manuscript Due : October 26, 2026
+
 Publication Date : Determined by the Editor-in-Chief
+
  
 
 For other details please visit http://airccse.org/journal/ijci/index.html
