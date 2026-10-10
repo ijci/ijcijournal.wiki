@@ -24,7 +24,28 @@ Problems with AI Training: sources and Consequences of Hallucination in Neural N
 <td><a href="https://ijcionline.com/paper/15/15426ijci01.pdf"target="_blank"><b>
 Problems with AI Training: sources and Consequences of Hallucination in Neural Network Models </td>
 </tr>
-
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15426ijci02.pdf"target="_blank"><b>
+Agentic AI and Impact Futures Markets: Aligning Incentives for Adaptive, Outcome-oriented Project Management <br>Achim von Heynitz, University of Erfurt, Germany </td>
+</tr>
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15426ijci03.pdf"target="_blank"><b>
+Development of an Enhanced Hybrid Intelligent Machine Learning Model for Maize Leaf Disease Detection and Classification <br> Olusola Bamidele Ayoade, Mumini Oyetunji Raji, Aminat Adejoke Akindele, Kemi Jemilat Yusuf-Mashopa,
+Muinat Folake Abdulrauff, Ibrahim Adebayo Raji, Fatima Bolanle Musah, Abiodun Timothy Adegbiji and
+Oluwafemi Micheal Amuda, Emmanuel Alayande University of Education, Nigeria </td>
+</tr>
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15426ijci04.pdf"target="_blank"><b>
+Socially Embedded Human-centered AI: The Human Filter as Ethical Infrastructure for AI-Mediated Decisions under Pressure, Hierarchy and Institutional Constraint <br> Katerina Katsamba and Waldemar Pfoertsch, University of Limassol (CIIM), Cyprus </td>
+</tr>
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15426ijci05.pdf"target="_blank"><b>
+Socially Innovative Design and Practice of Digital-intelligent Talent Cultivation <b> Hengwu, Shandong University of Finance and Economics, China</td>
+</tr>
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15426ijci06.pdf"target="_blank"><b>
+Securing Agentic Commerce Through Behavior-Aware Fraud Detection and Cybersecurity for Trusted AI-Agent Payment Authorization <br> Kayode Lateef Ogunsusi, American Express, USA</td>
+</tr>
 <h4><a name="aug"></a>June 2026, Volume 15, Number 3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
