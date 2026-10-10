@@ -1,4 +1,4 @@
-<h4><a name="aug"></a>October 2026, Volume 15, Number 5</h4>
+<h4><a name="aug"></a>December 2026, Volume 15, Number 6</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
@@ -16,6 +16,7 @@ A Synthesis-Based Method for Design Space Exploration in High-level Synthesis of
 <td><a href="https://ijcionline.com/paper/15/15526ijci02.pdf"target="_blank"><b>
 Who Assures the Assurer? A Position on Meta-Assurance for AI-mediated Evaluation </b> </a><br>Alan Katt, United Kingdom </td>
 </tr>
+</tbody>
 <h4><a name="aug"></a>August 2026, Volume 15, Number 4</h4>
 <table class="show" width="100%" align="center">
 <tbody>
