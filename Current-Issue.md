@@ -1,423 +1,423 @@
-<h4><a name="aug"></a>December 2026, Volume 15, Number 6</h4>
+<h4><a id="dec-2026"></a>December 2026, Volume 15, Number 6</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
 
 
-<h4><a name="aug"></a>October 2026, Volume 15, Number 5</h4>
+<h4><a id="oct-2026"></a>October 2026, Volume 15, Number 5</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15526ijci01.pdf"target="_blank"><b>
-A Synthesis-Based Method for Design Space Exploration in High-level Synthesis of RISC-V RV32IM Microprocessors Jonatas F. Rossetti and Wilson V. Ruggiero</b> </a><br>Jonatas F. Rossetti and Wilson V. Ruggiero, University of SÃ‹Å“ao Paulo, Brazil </td>
+<td><a href="https://ijcionline.com/paper/15/15526ijci01.pdf" target="_blank"><b>
+A Synthesis-Based Method for Design Space Exploration in High-level Synthesis of RISC-V RV32IM Microprocessors Jonatas F. Rossetti and Wilson V. Ruggiero</b> </a><br>Jonatas F. Rossetti and Wilson V. Ruggiero, University of São Paulo, Brazil </td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15526ijci02.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15526ijci02.pdf" target="_blank"><b>
 Who Assures the Assurer? A Position on Meta-Assurance for AI-mediated Evaluation </b> </a><br>Alan Katt, United Kingdom </td>
 </tr>
 </tbody>
-<h4><a name="aug"></a>August 2026, Volume 15, Number 4</h4>
+<h4><a id="aug-2026"></a>August 2026, Volume 15, Number 4</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15426ijci01.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15426ijci01.pdf" target="_blank"><b>
 Problems with AI Training: sources and Consequences of Hallucination in Neural Network Models </b> </a><br> Alan Chickinsky, USA</td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15426ijci02.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15426ijci02.pdf" target="_blank"><b>
 Agentic AI and Impact Futures Markets: Aligning Incentives for Adaptive, Outcome-oriented Project Management </b> </a><br> Achim von Heynitz, University of Erfurt, Germany </td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15426ijci03.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15426ijci03.pdf" target="_blank"><b>
 Development of an Enhanced Hybrid Intelligent Machine Learning Model for Maize Leaf Disease Detection and Classification </b> </a><br> Olusola Bamidele Ayoade, Mumini Oyetunji Raji, Aminat Adejoke Akindele, Kemi Jemilat Yusuf-Mashopa,
 Muinat Folake Abdulrauff, Ibrahim Adebayo Raji, Fatima Bolanle Musah, Abiodun Timothy Adegbiji and
 Oluwafemi Micheal Amuda, Emmanuel Alayande University of Education, Nigeria </td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15426ijci04.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15426ijci04.pdf" target="_blank"><b>
 Socially Embedded Human-centered AI: The Human Filter as Ethical Infrastructure for AI-Mediated Decisions under Pressure, Hierarchy and Institutional Constraint </b> </a><br> Katerina Katsamba and Waldemar Pfoertsch, University of Limassol (CIIM), Cyprus </td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15426ijci05.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15426ijci05.pdf" target="_blank"><b>
 Socially Innovative Design and Practice of Digital-intelligent Talent Cultivation </b> </a><br> Hengwu, Shandong University of Finance and Economics, China</td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15426ijci06.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15426ijci06.pdf" target="_blank"><b>
 Securing Agentic Commerce Through Behavior-Aware Fraud Detection and Cybersecurity for Trusted AI-Agent Payment Authorization</b> </a> <br> Kayode Lateef Ogunsusi, American Express, USA</td>
 </tr>
-<h4><a name="aug"></a>June 2026, Volume 15, Number 3</h4>
+<h4><a id="jun-2026"></a>June 2026, Volume 15, Number 3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci01.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15326ijci01.pdf" target="_blank"><b>
 ML-Behavior Class Partitioning: An Equivalence Class Partitioning-Inspired Approach to ML Testing </b> </a><br>
 Timothy Elvira, Jaxon Selzer, Juan Ortiz Couder and Omar Ochoa, Embry-Riddle Aeronautical University, United States</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci02.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15326ijci02.pdf" target="_blank"><b>
 Machine Learning-Assisted Classification of Gunshot Residue Particles Based on SEM-EDX Spectral Data</b> </a><br>
 Tolulope Bayode Abejide 1 , Graham Souch 2 , David Olayemi Alebiosu 2 , 1University of Derby, United Kingdom,
 2University of Derby , United Kingdom, 3Sunway University, Malaysia</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci03.pdf"target="_blank"><b>
-A Context-enriched Nl-to-sql Agent for Premier League Football Database Querying</b> </a><br>
+<td><a href="https://ijcionline.com/paper/15/15326ijci03.pdf" target="_blank"><b>
+A Context-enriched NL-to-SQL Agent for Premier League Football Database Querying</b> </a><br>
 John Hedlund-Fay , University of Sheffield, UK</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci04.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/15/15326ijci04.pdf" target="_blank"><b>
 School Career Guidance as an Educational Practice: Epistemological, Pedagogical, and Methodological Implications Based on the Work of Spiros Krivas </b> </a><br>
 Catherine Haliotou , Greece</td>
 </tr>
 </tbody>
 
-<h4><a name="aug"></a>June 2022, Volume 11, Number 3</h4>
+<h4><a id="jun-2022"></a>June 2022, Volume 11, Number 3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci01.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10321ijci01.pdf" target="_blank"><b>
 Some Insights from Alan Turing's Artificial Cognition Research </b> </a><br>
 Tunc Guven Kaya, Cognitive Science METU, Turkey</td>
 </tr>
 
-<h4><a name="aug"></a>June 2021, Volume 10, Number 3</h4>
+<h4><a id="jun-2021"></a>June 2021, Volume 10, Number 3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 
-<h4><a name="aug"></a>Volume 10, Number 3, June 2021</h4>
+<h4><a id="jun-2021"></a>Volume 10, Number 3, June 2021</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci01.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10321ijci01.pdf" target="_blank"><b>
 Improving the efficiency of key frame extraction using hybrid motion vectors </b> </a><br>
 Darshankumar D.Billur1,Dr.Manu T.M2,
 1KLE College of Engineering & Technology, Chikodi,India, 2, KLE Institute of Technology, Hubli, India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci02.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10321ijci02.pdf" target="_blank"><b>
 Speaker Identification System Built on A Hybrid Model Through Different Feature Extraction Techniques-A Review </b> </a><br>
 N.KALADHARAN1,R.ARUNKUMAR2,
 1Government Polytechnic College, Theni, India, 2FEAT, Annamalai University, India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci03.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10321ijci03.pdf" target="_blank"><b>
 Speaker Identification System Built on A Hybrid Model Through Different Feature Extraction Techniques-A Review</b> </a><br>
 N.KALADHARAN1,R.ARUNKUMAR2,
 1Government Polytechnic College, Theni, India, 2FEAT, Annamalai University, India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci04.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10321ijci04.pdf" target="_blank"><b>
 An Effective Approach To Reduce The Standard Cell Local Utilization And Congestion Using TCL </b> </a><br>
 Savithri C.N, Akshaya.A, Pradeepa.K, Yuvashree.K
 Sri Sairam Engineering College, India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/abstract/10231ijci05"target="_blank"><b>
+<td><a href="https://ijcionline.com/abstract/10231ijci05" target="_blank"><b>
 Design of ALU using 2T XOR gate and Decoder </b> </a><br>
 Aiyyappu Surendra babu, Ashokkumar.N
 SreeVidyanikethan Engineering College, Tirupati ,India,</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci06.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10321ijci06.pdf" target="_blank"><b>
 Design of ALU using 2T XOR gate and Decoder </b> </a><br>
 Aiyyappu Surendra babu, Ashokkumar.N
 Sree Vidya nikethan Engineering College, Tirupati, India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci07.pdf"target="_blank"><b>
-Iot Based Monitoring of Farm using Node MCU </b> </a><br>
+<td><a href="https://ijcionline.com/paper/10/10321ijci07.pdf" target="_blank"><b>
+IoT-Based Monitoring of Farm Using NodeMCU </b> </a><br>
 Anitha Sethumadhavan,Janani Sakthivel,Nivetha Vridhagiri,Chitra Raman
 Sri Sairam Engineering College, Chennai,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci08.pdf"target="_blank"><b>
-Iot Based Monitoring of Farm using Node MCU</b> </a><br>
+<td><a href="https://ijcionline.com/paper/10/10321ijci08.pdf" target="_blank"><b>
+IoT-Based Monitoring of Farm Using NodeMCU</b> </a><br>
 Savithri C.N, Akshaya.A, Pradeepa.K, Yuvashree.K
 Sri Sairam Engineering College, India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10321ijci09.pdf"target="_blank"><b>
-Analysis of Reversible Water Marking Techniques and Asymmetric Cryptosystem using DIEC </b> </a><br>
+<td><a href="https://ijcionline.com/paper/10/10321ijci09.pdf" target="_blank"><b>
+Analysis of Reversible Watermarking Techniques and Asymmetric Cryptosystem using DIEC </b> </a><br>
 Ashlin Rushmi C A, Vinoth Kumar C
 Sri Sivasubramaniya Nadar College of Engineering, Chennai, India</td>
 </tr>
 </tbody>
 </table>
-<h4><a name="aug"></a>Volume 10, Number 1/2, May 2021</h4>
+<h4><a id="volume-10"></a>Volume 10, Number 1/2, May 2021</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci01.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci01.pdf" target="_blank"><b>
 Internet of Things (IoT) Based surgery with Innovative Combination of Artificial Intelligence and Human Intelligence </b> </a><br>
 R.Samyuktha1,B.Gayathri2,
 1Dhanalakshmi Srinivasan Institute of Technology ,India, 2, Bishop Heber college,India</td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci02.pdf"target="_blank"><b>
-Crop Quality Prediction Using Ml And Neural Networks</b> </a><br>
+<td><a href="https://ijcionline.com/paper/10/10221ijci02.pdf" target="_blank"><b>
+Crop Quality Prediction Using ML and Neural Networks</b> </a><br>
 Kanakaveti Narasimha Dheeraj1, Goutham. R. J ,Arthi. L
 Sri Sairam Engineering College ,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10//10221ijci03.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci03.pdf" target="_blank"><b>
 Distracted Driver Behaviour Recognition with Computer Vision using Deep Convolutional Neural Network in Real World Application </b> </a><br>
 M. Ananthi1,Bharathram. P 2,Rahul Narayanan. L3
 1,2,3Sri Sairam Engineering College ,India,</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10//10221ijci04.pdf"target="_blank"><b>
-Efficient Detection of Phising Hyperlinks using Machine Learning </b> </a><br>
+<td><a href="https://ijcionline.com/paper/10/10221ijci04.pdf" target="_blank"><b>
+Efficient Detection of Phishing Hyperlinks using Machine Learning </b> </a><br>
 Anshumaan Mishra,Fancy SRM Institute of Science and Technology, Kancheepuram ,India,</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci05.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci05.pdf" target="_blank"><b>
 Feature Extraction and Classification of Segmented ECG Signals Based on Radial Basis Function and Random Forest Methodology </b> </a><br>
 Rexy J1,Velmani P 2,Rajakumar T.C3 1Manonmanium Sundaranar University,India,2The M.D.T Hindu College,India,3St. Xavier’s College,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci06.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci06.pdf" target="_blank"><b>
 Comparative Analysis of Trust Establishment Model to Identify Malicious Nodes in SIoT </b> </a><br>
 Anciline JeniferJ,Piramu PreethikaS K
 Vels Institute of Science, Technology & Advanced Studies ( VISTAS ),India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci07.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci07.pdf" target="_blank"><b>
 A Novel Approach to Optimize Water and Fertilizers in Agriculture using IoT </b> </a><br>
 D.Louisa Mary1, M.Ramakrishnan2
 1St.Johns College,Tirunelveli,India,2Madurai Kamarajar University,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci08.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci08.pdf" target="_blank"><b>
 Segmentation of Visceral Adipose Tissue causing Central Obesity using Deep Learning on Abdominal MRI </b> </a><br>
 B Sudha Devi1,D.S Misbha2
 1,2, Nesamony Memorial Christian College, Marthandam, India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci09.pdf"target="_blank"><b>
-Block Chain in Fake Product Identification System Using QR Code </b> </a><br>
+<td><a href="https://ijcionline.com/paper/10/10221ijci09.pdf" target="_blank"><b>
+Blockchain in Fake Product Identification System Using QR Code </b> </a><br>
 Udhaya Nila,Abalin Luther,Aathi Vignesh
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci10.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci10.pdf" target="_blank"><b>
 Online MCA (Pok) </b> </a><br>
 M. Ahamed Fysal,P.Sahaya Jenitha,S.Ganapathy Subramanian
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci11.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci11.pdf" target="_blank"><b>
 FX Infrastructure Complaint Management System</b> </a><br>
 R.Samyuktha1,B.Gayathri2,
 1Dhanalakshmi Srinivasan Institute of Technology ,India, 2, Bishop Heber college,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci12.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci12.pdf" target="_blank"><b>
 Self Attendance using OTP in Android </b> </a><br>
 Lokesh,Sahaya Jenitha,Sivanesh
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci13.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci13.pdf" target="_blank"><b>
 Fx Calories Calculator & Fitness Advisor </b> </a><br>
 N.Shahul Ashfar,J.Abalin Lurther,L.Antro James
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci14.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci14.pdf" target="_blank"><b>
 Womens Safety Mobile App </b> </a><br>
 N. Ramesh Kannan,S.Sujitha,S.Ganapathy Subramanian
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci15.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci15.pdf" target="_blank"><b>
 FX Media(Campus Social Media) </b> </a><br>
 Robin,P.Sahaya Jenitha,Santhosh
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci16.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci16.pdf" target="_blank"><b>
 FX Event Organization </b> </a><br>
 Muthu Krishnan.S,Angelin Ranjithamani.D,Deepa.C
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci17.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci17.pdf" target="_blank"><b>
 SCAD Geo Spatial Web Solution</b> </a><br>
 Roshini ,Angelin Ranjithamani,Deepa
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci18.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci18.pdf" target="_blank"><b>
 Online Electrical Goods and Crew</b> </a><br>
 S.Paul Pushpa,D.Angeline Ranjithamani,S.Sowmiya
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci19.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci19.pdf" target="_blank"><b>
 E-Cards Download</b> </a><br>
 K Rabiyathul Basaria,S Sujitha,K Nambi Natchiar
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci20.pdf"target="_blank"><b>
-Personality Prediction using through CV Analysis </b> </a><br>
+<td><a href="https://ijcionline.com/paper/10/10221ijci20.pdf" target="_blank"><b>
+Personality Prediction through CV Analysis </b> </a><br>
 Muthu selvi M, Angeline Ranjitha Mani,Abinaya V
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci21.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci21.pdf" target="_blank"><b>
 Vehicle Breakdown Assistance </b> </a><br>
 Nivetha M,Sujtha S,Abinaya V
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci22.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci22.pdf" target="_blank"><b>
 A Novel Online Approach for Jazzy Jewels</b> </a><br>
 Subha J,Sujitha S,Subalakshmi K
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci23.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci23.pdf" target="_blank"><b>
 Data Integrity Protection in Cloud </b> </a><br>
 Indira G,Sujitha S,S.Ganapathy Subramanian
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci24.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci24.pdf" target="_blank"><b>
 Pulling Data from Multiple Websites to Identify Best Deals on Auction Websites</b> </a><br>
 Guru Sharmila S,Arul Amalraj A,Subalakshmi K
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci25.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci25.pdf" target="_blank"><b>
 E-Voting with Hybrid Encryption RSA Algorithm </b> </a><br>
 V.Selva Bhuvaneshwari,D.Angeline Rangithamani,K.Aathi Vignesh
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci26.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci26.pdf" target="_blank"><b>
 FX Healthy Physical </b> </a><br>
 H.Mohamed Masood,J.Abalin Luther,R.Kejapriya
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci27.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci27.pdf" target="_blank"><b>
 FX Job Recruitment </b> </a><br>
 Padmanaban,Sujitha,Muppidathi@Priya
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci28.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci28.pdf" target="_blank"><b>
 Online ALMA Development </b> </a><br>
 K.Venkatesh Prabu,S.Sujitha,M.Muppidathi@Priya
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci29.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci29.pdf" target="_blank"><b>
 Defending Virtual Gross System from Software GUSTY </b> </a><br>
 A.SUBASH,SAHAYA JENITHA,ALLEN STEVE
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci30.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci30.pdf" target="_blank"><b>
 Online Campus Selection Process</b> </a><br>
 K.Parvathi,S.Sujitha,Allen steve
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci31.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci31.pdf" target="_blank"><b>
 Dawn Symbo </b> </a><br>
 N.Anna lakshmi,P.Sahaya Jenitha,T.Marivjayakumar
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci32.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci32.pdf" target="_blank"><b>
 Online Auction System </b> </a><br>
 S.Kokila,J.AbalinLuther,T.Marivijayakumar
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci33.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci33.pdf" target="_blank"><b>
 Authentication of Unused Medicine Domination for NGOs </b> </a><br>
 J.Esther Jenslin,P.Sahaya Jenitha,S.Sri Selva Meenakshi
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci34.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci34.pdf" target="_blank"><b>
 Automated Access Communication System </b> </a><br>
 Uppliammal S,Stanley D,S.Sowmiya
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 
 <tr>
-<td><a href="https://ijcionline.com/paper/10/10221ijci35.pdf"target="_blank"><b>
+<td><a href="https://ijcionline.com/paper/10/10221ijci35.pdf" target="_blank"><b>
 Brain Tumor Detection using Image Processing</b> </a><br>
 Nithyasree C,Stanley D,Subalakshmi K
 Francis Xavier Engineering college,Tirunelveli,India</td>
 </tr>
 </tbody>
 </table>
-<h4><a name="aug"></a>June 2020, Volume 9, Number 1/2/3</h4>
+<h4><a id="jun-2020"></a>June 2020, Volume 9, Number 1/2/3</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><a href="https://aircconline.com/ijci/V9N3/9320ijci01.pdf"target="_blank"><b>
-An Analytical Analysis of Path Loss Models for Mobile Cellular Wireless Communications </b> </a><br>
+<td><a href="https://aircconline.com/ijci/V9N3/9320ijci01.pdf" target="_blank"><b>
+An Analysis of Path Loss Models for Mobile Cellular Wireless Communications </b> </a><br>
 Md. Shariful Islam1*, Md. AshekRaihan Mahmud1, Md. Jashim Uddin1 and PallabKanti Podder2, 1Islamic University, Bangladesh, 2Pabna University of Science and Technology, Bangladesh</td>
 </tr>
 </tbody>
 </table>
-<h4><a name="aug"></a>February 2019, Volume 8, Number 1</h4>
+<h4><a id="feb-2019"></a>February 2019, Volume 8, Number 1</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><a href="http://aircconline.com/ijci/V8N1/8119ijci01.pdf"target="_blank"><b>
+<td><a href="http://aircconline.com/ijci/V8N1/8119ijci01.pdf" target="_blank"><b>
 Hybrid Mortality Prediction Using Multiple Source Systems </b> </a><br>
 Isaac Mativo1, Yelena Yesha1, Michael Grasso2, Tim Oates1, Qian Zhu3, 1 Department of Computer Science, University of Maryland Baltimore County (UMBC), 2University of Maryland Baltimore (UMB) and 3Department of Information Systems, University of Maryland Baltimore County(UMBC)</td>
 </tr>
@@ -448,7 +448,7 @@ E. L. Pankratov and E. A. Bulaeva, Nizhny Novgorod State University, Russia<br><
 
 <h3><strong><span style="color: #008000;">April 2016, Volume 5, Number 2</span>
 </strong></h3>
-</strong><a href="http://aircconline.com/ijci/V5N2/5216ijci01.pdf" target="_blank">Invivo Pattern Recognition and Digital Image Analysis Shear Stress Distribution in Human Eye</a><br>
+</strong><a href="http://aircconline.com/ijci/V5N2/5216ijci01.pdf" target="_blank">In Vivo Pattern Recognition and Digital Image Analysis Shear Stress Distribution in Human Eye</a><br>
 Joseph Antony, University of Leeds, UK<br><br>
 <a href="http://aircconline.com/ijci/V5N2/5216ijci02.pdf" target="_blank">Effective Bandwidth Analysis of MIMO Based Mobile Cloud Computing</a><br>
 Suremya Varghese and Ganesan Subramanian, Manipal University, UAE<br><br>
@@ -507,7 +507,7 @@ Prakash K.C, Vinesh P.V, Jayakrishnan M.P, Dinesh R, Mohammad Ameen and Vasudeva
 <a href="http://aircconline.com/ijci/V5N2/5216ijci20.pdf" target="_blank">Implementation of linear detection techniques to overcome channel effects in mimo</a><br>
 Gopika k and M Mathurakani, Toc H Institute of Science and Technology, India<br><br>
 
-<a href="http://aircconline.com/ijci/V5N2/5216ijci21.pdf" target="_blank">Information saturation inmultispectral pixel level imagefusion</a><br>
+<a href="http://aircconline.com/ijci/V5N2/5216ijci21.pdf" target="_blank">Information saturation in multispectral pixel-level image fusion</a><br>
 Preema Mole and M Mathurakani, Toc H Institute of Science and Technology, India<br><br>
 
 <a href="http://aircconline.com/ijci/V5N2/5216ijci22.pdf" target="_blank">Large Universe CP-ABE With Whitebox Traceability</a><br>
@@ -540,7 +540,7 @@ Minni Mohan1 And Siddharth Shelly2, 1M.A College of Engineering and 1Mar Athanas
 <a href="http://aircconline.com/ijci/V5N2/5216ijci31.pdf" target="_blank">Compact microwave planar band pass filter</a><br>
 Ambily K and Anila P V, Mar Athanasius Engineering College, India<br><br>
 
-<a href="http://aircconline.com/ijci/V5N2/5216ijci32.pdf" target="_blank">Compression and decompressionof biomedical signals</a><br>
+<a href="http://aircconline.com/ijci/V5N2/5216ijci32.pdf" target="_blank">Compression and decompression of biomedical signals</a><br>
 Anjaly Joseph T and Arun.K.L, Mar Athanasius College Of Engineering, India<br><br>
 
 <a href="http://aircconline.com/ijci/V5N2/5216ijci33.pdf" target="_blank">Digital receiver subsystem using ddsfrequency synthesizer</a><br>
@@ -576,7 +576,7 @@ Mahima Susan Abraham and Jiby J Puthiyidam, College of Engineering, Poonjar, Ind
 <a href="http://aircconline.com/ijci/V5N2/5216ijci44.pdf" target="_blank">Hierarchical Partition-Based Anonymous Routing Protocol (HPAR) in MANET for Efficient and Secure Transmission</a><br>
 Fahmida Aseez and Sheena mathew, Cochin University of Science and Technology, India</p><br><br>
 
-<h4><a name="aug"></a>December 2015, Volume 4, Number 6</h4>
+<h4><a id="dec-2015"></a>December 2015, Volume 4, Number 6</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
@@ -600,7 +600,7 @@ Neha A. Mohadikar and M. V. Nimbalkar, Sinhgad College of Engineering, India
 </tbody>
 </table>
 
-<h4><a name="aug"></a>October 2015, Volume 4, Number 5</h4>
+<h4><a id="oct-2015"></a>October 2015, Volume 4, Number 5</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
@@ -614,7 +614,7 @@ Sheenam, Punjabi University, India</td>
 </tbody>
 </table>
 
-<h4><a name="aug"></a>August 2015, Volume 4, Number 4</h4>
+<h4><a id="aug-2015"></a>August 2015, Volume 4, Number 4</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
@@ -672,7 +672,7 @@ S. Vijayarani and S.Dhayanand, Bharathiar University, India</td>
         Sarika Hegde<sup>1</sup> and Surendra Shetty<sup>2</sup>, <sup>1</sup>NITTE Mahalinga Adyanthaya Memorial Institute of Technology and <sup>2</sup>K. K. Achary, Yenepoya University, India</p></td>
     </tr>
     <tr>
-      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci05.pdf">PdfEfficient Energy Utilization Path Algorithm in Wireless Sensor Networks</a></strong>  <br />
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci05.pdf">Efficient Energy Utilization Path Algorithm in Wireless Sensor Networks</a></strong>  <br />
         K.Ramanan, Sathyabama University and E.Baburaj, Narayanaguru College of Engineering&amp;Technology, India</p></td>
     </tr>
     <tr>
@@ -684,7 +684,7 @@ S. Vijayarani and S.Dhayanand, Bharathiar University, India</td>
         V.K.Manupati, N.Arudhra, P.Vigneshwar, D.RajaShekar and M.Yaswanth, KL University, India</p></td>
     </tr>
     <tr>
-      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci08.pdf"> Control Strategy of Prosthetic Leg Using Smart Device</a></strong> <br />
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci08.pdf"> Control Strategy of a Prosthetic Leg Using a Smart Device</a></strong> <br />
         Y.Kalyana Chakravarthy, A. Siva Kumar, K.Susmitha, D.Tarun and A.Srinath, Koneru Lakshmaiah, India</p></td>
     </tr>
     <tr>
@@ -736,7 +736,7 @@ S. Vijayarani and S.Dhayanand, Bharathiar University, India</td>
         Suresh Laxman Ushalwar and M.B. Nagori, Government College of Engineering, India</p></td>
     </tr>
     <tr>
-      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci21.pdf">Automatic Logo Extraction from Document Imgaes</a></strong>  <br />
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci21.pdf">Automatic Logo Extraction from Document Images</a></strong>  <br />
         Umesh D.Dixit and M.S.Shirdhonkar, B.L.D.E.A's V.P. Dr.P.G.Halakatti College of Engineering and Technology, India</p></td>
     </tr>
     <tr>
@@ -744,7 +744,7 @@ S. Vijayarani and S.Dhayanand, Bharathiar University, India</td>
         S Anandalatchoumy and G Sivaradje, Pondicherry Engineering College, India</p></td>
     </tr>
     <tr>
-      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci23.pdf">Optimisation Based on Simulation: A Patient Asmission Scheduling Problem In A Radiology Department Case Study</a></strong> <br />
+      <td><p><strong><a href="http://airccse.org/journal/ijci/papers/4215ijci23.pdf">Optimisation Based on Simulation: A Patient Admission Scheduling Problem In A Radiology Department Case Study</a></strong> <br />
         V.K.Manupati, G.Mourya Teja, Zakir Hussain S K, Y.Sandeep and A.Akhil Varma, KL University, India</p></td>
     </tr>
     <tr>
@@ -819,7 +819,7 @@ S. Vijayarani and S.Dhayanand, Bharathiar University, India</td>
   <p>M.A.A. Mashud<sup>1</sup>, S.M.S. Hossain<sup>2</sup>, M.S. Hossain<sup>1</sup>, M.A. Razzaque<sup>1</sup> and M.S. Islam<sup>3</sup>, 1Islamic University, Bangladesh, 2Govt. B.L. College, Bangladesh and 3Gono Bishwabidyalay, Bangladesh</p></td>
 </tr>
 <tr>
-<td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa03.pdf">Simple Practice Based on the Platform Design for Smart TV & N-Screen Services in Open Cloud Environmen</a></strong></p>
+<td><p><strong><a href="http://airccse.org/journal/ijcsa/papers/4414ijcsa03.pdf">Simple Practice Based on the Platform Design for Smart TV & N-Screen Services in Open Cloud Environment</a></strong></p>
   <p>
    JuByoung Oh<sup>1</sup> and Ohseok Kwon<sup>2</sup>, <sup>1</sup>Koino, Inc., Korea and <sup>2</sup>Chungnam National University, Korea</p></td>
 </tr>
