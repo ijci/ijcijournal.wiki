@@ -1,8 +1,16 @@
-<h4><a id="dec-2026"></a>December 2026, Volume 15, Number 6</h4>
+<h4><a id="oct-2026"></a>October 2026, Volume 15, Number 5</h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <table>
-
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15526ijci01.pdf" target="_blank"><b>
+A Synthesis-Based Method for Design Space Exploration in High-level Synthesis of RISC-V RV32IM Microprocessors Jonatas F. Rossetti and Wilson V. Ruggiero</b> </a><br>Jonatas F. Rossetti and Wilson V. Ruggiero, University of São Paulo, Brazil </td>
+</tr>
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15526ijci02.pdf" target="_blank"><b>
+Who Assures the Assurer? A Position on Meta-Assurance for AI-mediated Evaluation </b> </a><br>Alan Katt, United Kingdom </td>
+</tr>
+</tbody>
 
 <h4><a id="oct-2026"></a>October 2026, Volume 15, Number 5</h4>
 <table class="show" width="100%" align="center">
@@ -77,35 +85,7 @@ Catherine Haliotou , Greece</td>
 </tr>
 </tbody>
 
-<h4><a id="jun-2026"></a>June 2022, Volume 11, Number 3</h4>
-<table class="show" width="100%" align="center">
-<tbody>
-<table>
-<tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci01.pdf" target="_blank"><b>
-ML-Behavior Class Partitioning: An Equivalence Class Partitioning-Inspired Approach to ML Testing </b> </a><br>
-Timothy Elvira, Jaxon Selzer, Juan Ortiz Couder and Omar Ochoa, Embry-Riddle Aeronautical University, United States</td>
-</tr>
 
-<tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci02.pdf" target="_blank"><b>
-Machine Learning-Assisted Classification of Gunshot Residue Particles Based on SEM-EDX Spectral Data</b> </a><br>
-Tolulope Bayode Abejide 1 , Graham Souch 2 , David Olayemi Alebiosu 2 , 1University of Derby, United Kingdom,
-2University of Derby , United Kingdom, 3Sunway University, Malaysia</td>
-</tr>
-
-<tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci03.pdf" target="_blank"><b>
-A Context-enriched NL-to-SQL Agent for Premier League Football Database Querying</b> </a><br>
-John Hedlund-Fay , University of Sheffield, UK</td>
-</tr>
-
-<tr>
-<td><a href="https://ijcionline.com/paper/15/15326ijci04.pdf" target="_blank"><b>
-School Career Guidance as an Educational Practice: Epistemological, Pedagogical, and Methodological Implications Based on the Work of Spiros Krivas </b> </a><br>
-Catherine Haliotou , Greece</td>
-</tr>
-</tbody>
 
 <h4><a id="jun-2022"></a>June 2022, Volume 11, Number 3</h4>
 <table class="show" width="100%" align="center">
