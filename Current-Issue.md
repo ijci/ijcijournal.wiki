@@ -1,3 +1,21 @@
+<h4><a name="aug"></a>December 2026, Volume 15, Number 6</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<table>
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15426ijci01.pdf"target="_blank"><b>
+Problems with AI Training: sources and Consequences of Hallucination in Neural Network Models </td>
+</tr>
+
+<h4><a name="aug"></a>October 2026, Volume 15, Number 5</h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<table>
+<tr>
+<td><a href="https://ijcionline.com/paper/15/15426ijci01.pdf"target="_blank"><b>
+Problems with AI Training: sources and Consequences of Hallucination in Neural Network Models </td>
+</tr>
+
 <h4><a name="aug"></a>August 2026, Volume 15, Number 4</h4>
 <table class="show" width="100%" align="center">
 <tbody>
